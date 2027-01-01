@@ -1,0 +1,15 @@
+<!-- HTML and CSS can't do the maths, so they draw the answer. -->
+<ul class="hills">
+  <li style="--h: 72">Python</li>
+  <li style="--h: 55">Kotlin</li>
+</ul>
+
+<style>
+  .hills { display: flex; align-items: end; height: 200px; }
+  .hills li {
+    flex: 1;
+    height: calc(var(--h) * 1%);
+    border-radius: 50% 50% 0 0;
+    background: seagreen;
+  }
+</style>

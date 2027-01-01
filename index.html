@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aditya Raj Gupta, software developer in Kampala</title>
+<meta name="description" content="Aditya Raj Gupta builds Python backends, websites and native Android apps from Kampala, Uganda. See his projects and get in touch.">
+<meta property="og:title" content="Aditya Raj Gupta, software developer">
+<meta property="og:description" content="Python backends, websites and native Android apps, built end to end.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://adityaraj8118.github.io/PORTFOLIO/">
+<meta property="og:image" content="https://adityaraj8118.github.io/PORTFOLIO/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101a4a">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to my work</a>
+
+<header class="hero" id="home">
+  <canvas class="sky" aria-hidden="true"></canvas>
+  <div class="sun">
+    <img src="images/portrait.webp" width="900" height="900" alt="Aditya Raj Gupta, wearing blue glasses and a crimson shirt">
+  </div>
+  <canvas class="land" aria-hidden="true"></canvas>
+  <div class="signs" aria-label="Languages I write"></div>
+
+  <nav class="nav" aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#languages">Languages</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="clock">
+    <label for="hour">Kampala time <output id="clock" for="hour"></output></label>
+    <input type="range" id="hour" min="0" max="23.75" step="0.25">
+    <button type="button" id="now" hidden>Back to now</button>
+  </div>
+
+  <div class="intro">
+    <h1 aria-label="Aditya Raj Gupta"><span aria-hidden="true">Aditya</span><span aria-hidden="true">Raj Gupta</span></h1>
+    <p>I build software end to end: Python backends, websites and native Android apps. Based in Kampala, the city of seven hills.</p>
+    <div class="actions">
+      <a class="button solid" href="#work">See my work</a>
+      <a class="button" href="https://wa.me/919852592510" target="_blank" rel="noopener">WhatsApp me</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="work" id="work" aria-labelledby="work-title">
+    <div class="drive">
+      <h2 id="work-title">Work along the road</h2>
+      <div class="track" tabindex="0" role="group" aria-label="Projects, scroll sideways">
+
+        <article class="board">
+          <div class="face"><img src="images/planner.webp" width="1120" height="700" loading="lazy" alt="Smart Daily Planner showing four tasks with deadlines"></div>
+          <div class="plate">
+            <h3>Smart Daily Planner</h3>
+            <p>A task planner with accounts, email codes at sign-up and a daily push reminder. It comes with TaskBell, a native Android app that rings at the exact minute, even when it is closed.</p>
+            <p class="made">Flask, PostgreSQL, Web Push, Kotlin, Jetpack Compose</p>
+            <p class="links"><a href="https://github.com/Adityaraj8118/smart-daily-planner" target="_blank" rel="noopener">Planner code</a></p>
+          </div>
+        </article>
+
+        <article class="board">
+          <div class="face chart" role="img" aria-label="Animation: a candlestick chart is scanned and its values fill a spreadsheet">
+            <svg viewBox="0 0 560 350" aria-hidden="true">
+              <rect width="560" height="350" fill="#14213f"/>
+              <g id="candles"></g>
+              <rect class="scan" x="28" y="38" width="5" height="274" fill="#ffb21a"/>
+              <g id="cells"></g>
+            </svg>
+          </div>
+          <div class="plate">
+            <h3>AI Trading Chart Transcriber</h3>
+            <p>Reads screenshots of trading charts with the Gemini Vision API and writes 20 indicators per chart into a formatted Excel report, so nobody has to copy them by hand.</p>
+            <p class="made">Python, Gemini API, openpyxl, pywin32</p>
+            <p class="links"><a href="https://github.com/Adityaraj8118/AI-Trading-Chart-Transcriber" target="_blank" rel="noopener">Transcriber code</a></p>
+          </div>
+        </article>
+
+        <article class="board">
+          <div class="face"><img src="images/tohfa.webp" width="1120" height="700" loading="lazy" alt="Tohfa Restaurant home page with a large photo of pav bhaji"></div>
+          <div class="plate">
+            <h3>Tohfa Restaurant &amp; Bar</h3>
+            <p>A client website for an Indian restaurant in Bukoto, Kampala. It knows whether the kitchen is open, searches a 331-item menu and sends orders through WhatsApp. This is the client preview.</p>
+            <p class="made">HTML, CSS, JavaScript</p>
+            <p class="links"><a href="https://adityaraj8118.github.io/tohfa-website/" target="_blank" rel="noopener">Visit Tohfa</a> <a href="https://github.com/Adityaraj8118/tohfa-website" target="_blank" rel="noopener">Tohfa code</a></p>
+          </div>
+        </article>
+
+        <article class="board">
+          <div class="face"><img src="images/sarthiitech.webp" width="1120" height="700" loading="lazy" alt="SarthiiTECH home page with a sphere made of points"></div>
+          <div class="plate">
+            <h3>SarthiiTECH website</h3>
+            <p>The site of the IT company I co-founded. It has internship tracks, an application form, certificate verification and a 3D logo that reacts as you scroll.</p>
+            <p class="made">JavaScript, Three.js, GSAP</p>
+            <p class="links"><a href="https://adityaraj8118.github.io/sarthiitech-website/" target="_blank" rel="noopener">Visit SarthiiTECH</a> <a href="https://github.com/Adityaraj8118/sarthiitech-website" target="_blank" rel="noopener">SarthiiTECH code</a></p>
+          </div>
+        </article>
+
+        <article class="board">
+          <div class="face"><img src="images/dialogue-studio.webp" width="1120" height="700" loading="lazy" alt="Dialogue Studio editor with a fictional chat and its settings"></div>
+          <div class="plate">
+            <h3>Dialogue Studio</h3>
+            <p>An editor for fictional chat stories. It draws every frame on a canvas, exports images and video, and turns a story into a link that friends can play. Works offline.</p>
+            <p class="made">JavaScript, Canvas API, MediaRecorder, PWA</p>
+            <p class="links"><a href="https://adityaraj8118.github.io/DUMMY-CHAT/" target="_blank" rel="noopener">Open Dialogue Studio</a> <a href="https://github.com/Adityaraj8118/DUMMY-CHAT" target="_blank" rel="noopener">Studio code</a></p>
+          </div>
+        </article>
+
+        <article class="board">
+          <div class="face"><img src="images/adhoora.webp" width="1120" height="700" loading="lazy" alt="Adhoora opening scene: two cups by a rainy window"></div>
+          <div class="plate">
+            <h3>Adhoora</h3>
+            <p>An interactive story about someone you never finished talking to. Five scenes of rain, old messages and unsent drafts. Nothing you type is saved.</p>
+            <p class="made">HTML, CSS, JavaScript</p>
+            <p class="links"><a href="https://adityaraj8118.github.io/Adhoora/" target="_blank" rel="noopener">Read Adhoora</a> <a href="https://github.com/Adityaraj8118/Adhoora" target="_blank" rel="noopener">Adhoora code</a></p>
+          </div>
+        </article>
+
+        <article class="board">
+          <div class="face"><img src="images/sakura.webp" width="1120" height="700" loading="lazy" alt="A glowing 3D tree growing out of a ring of light"></div>
+          <div class="plate">
+            <h3>Sakura</h3>
+            <p>A cherry tree that grows, blossoms and scatters, live in 3D in the browser. A Python version renders the same idea frame by frame to video.</p>
+            <p class="made">Three.js, WebGL, Python</p>
+            <p class="links"><a href="https://adityaraj8118.github.io/Animations/" target="_blank" rel="noopener">Watch Sakura</a> <a href="https://github.com/Adityaraj8118/Animations" target="_blank" rel="noopener">Sakura code</a></p>
+          </div>
+        </article>
+
+        <article class="board building">
+          <div class="face lili" role="img" aria-label="Drawing of a billboard still under construction, with the name Lili">
+            <svg viewBox="0 0 560 350" aria-hidden="true">
+              <rect width="560" height="350" fill="#ffb21a"/>
+              <text x="280" y="222" text-anchor="middle" class="lili-name">Lili</text>
+              <g stroke="#16204a" stroke-width="6" fill="none">
+                <path d="M40 350V30M200 350V30M360 350V30M520 350V30M20 110H540M20 250H540"/>
+                <path d="M40 250L200 110M360 250L520 110" stroke-width="4"/>
+              </g>
+              <g class="crane"><path d="M440 0V62" stroke="#16204a" stroke-width="4"/><rect x="402" y="62" width="76" height="40" fill="#b3123f"/></g>
+            </svg>
+          </div>
+          <div class="plate">
+            <h3>Lili, in progress</h3>
+            <p>A personal desktop assistant that acts before it is asked. The plan: suggest replies for my approval, watch traffic and weather, and tell me when to leave.</p>
+            <p class="made">Code is private for now</p>
+          </div>
+        </article>
+      </div>
+      <canvas class="road" aria-hidden="true"></canvas>
+    </div>
+  </section>
+
+  <section class="languages" id="languages" aria-labelledby="lang-title">
+    <div class="wrap">
+      <h2 id="lang-title">One program, seven languages</h2>
+      <p class="lead">This small program turns a name into the height of a hill. I wrote it in every language below, and the answers match. They set the height of the seven hills at the top of this page.</p>
+
+      <div class="lab">
+        <div class="tabs" role="tablist" aria-label="Language"></div>
+        <div class="code" role="tabpanel" id="code-panel" tabindex="0">
+          <p class="file"></p>
+          <pre><code></code></pre>
+        </div>
+        <div class="used">
+          <h3></h3>
+          <p></p>
+        </div>
+      </div>
+
+      <form class="try" autocomplete="off">
+        <label for="your-name">Type your name and add your hill</label>
+        <input id="your-name" type="text" maxlength="24" placeholder="Your name">
+        <p id="your-height" role="status">The C++ version will work it out, right here in your browser.</p>
+      </form>
+      <ul class="hills" aria-label="Hill height for each language"></ul>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="story">
+        <h2 id="about-title">From Ambala to Kampala</h2>
+        <p class="lead">I studied computer applications with an AI and machine learning specialization, then moved to Uganda to build things people use every day.</p>
+        <p>Most of my work starts in Python and ends on someone's phone. I like handling the whole path: database, backend, interface and launch. Right now I'm going deeper into machine learning and SQL.</p>
+        <dl>
+          <div><dt>Co-founder and CEO</dt><dd><a href="https://adityaraj8118.github.io/sarthiitech-website/" target="_blank" rel="noopener">SarthiiTECH Solutions</a>, which builds websites and apps and runs online internships</dd></div>
+          <div><dt>Also at</dt><dd>No Cod Ltd, Kampala</dd></div>
+          <div><dt>Degree</dt><dd>BCA, AI and ML specialization, MMDU Ambala</dd></div>
+          <div><dt>Internship</dt><dd>Python programming, CodSoft</dd></div>
+          <div><dt>Training</dt><dd>Python, QSpiders</dd></div>
+        </dl>
+      </div>
+      <canvas class="dots" role="img" aria-label="Portrait of Aditya made of printed dots"></canvas>
+    </div>
+  </section>
+</main>
+
+<footer class="contact" id="contact">
+  <canvas class="sky" aria-hidden="true"></canvas>
+  <canvas class="land" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <h2>Tell me what you need built</h2>
+      <p class="lead">A website, an app or a backend. Write a few lines and I'll reply.</p>
+      <ul class="reach">
+        <li><a href="https://wa.me/919852592510" target="_blank" rel="noopener">WhatsApp: +91 98525 92510</a></li>
+        <li><a href="mailto:adityarajgupta0807@gmail.com">adityarajgupta0807@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/aditya-raj-gupta-18241a264" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/Adityaraj8118" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+    <form id="message-form" novalidate>
+      <label for="from">Your name</label>
+      <input id="from" name="name" type="text" maxlength="80" autocomplete="name" required>
+      <div class="reply-to" hidden>
+        <label for="email">Your email</label>
+        <input id="email" name="email" type="email" maxlength="120" autocomplete="email">
+      </div>
+      <label for="message">What do you need?</label>
+      <textarea id="message" name="message" rows="5" maxlength="1500" required></textarea>
+      <input class="trap" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="actions">
+        <button class="button solid" type="submit" value="whatsapp">Send on WhatsApp</button>
+        <button class="button" type="submit" value="email">Send by email</button>
+      </div>
+      <p class="status" role="status"></p>
+    </form>
+  </div>
+  <p class="end">Designed and built by Aditya Raj Gupta</p>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="data/lab.js"></script>
+<script src="data/portrait.js"></script>
+<script src="js/engine.wasm.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
