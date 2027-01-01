@@ -1,0 +1,3 @@
+# Built by tools/build.py, so GitHub should not count these as hand-written JavaScript
+data/*.js linguist-generated=true
+js/engine.wasm.js linguist-generated=true
